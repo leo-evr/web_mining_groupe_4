@@ -27,10 +27,6 @@ venv/
 env/
 .ipynb_checkpoints/
 
-# Notes internes de l'enseignant, hors du depot public
-evaluation.md
-MISE-EN-ROUTE.md
-
 # Systeme
 .DS_Store
 Thumbs.db
